@@ -47,6 +47,13 @@ Die Reviews wurden mit mehreren Sampling-Strategien ausgewählt, um eine gute **
 Ziel ist es, ein robustes Modell für die spätere automatische Multi-Label-Klassifikation zu trainieren.
 
 --- 
+<h2 align="center">SHOWCASE</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/samaneh-asghari/datadish-recommendation-app/main/DataDish.gif" width="800" alt="DataDish Demo">
+</p>
+
+---
 ## 🚀 APP STARTEN
 
 ### ➕ Datenbank erstellen
